@@ -4,10 +4,10 @@ Gerada por `scripts/sync.py`. Revise antes de aprovar o PR.
 
 ## oh-my-claudecode
 
-Upstream: `https://github.com/Yeachan-Heo/oh-my-claudecode.git` @ `b8fe8682ae5b`  
+Upstream: `https://github.com/Yeachan-Heo/oh-my-claudecode.git` @ `a1ae209c2868`  
 Skills: 12 · Agentes: 19
 
-Versão: `2026.1130.0`
+Versão: `2026.1207.0`
 
 **Padrões de risco:** nenhum
 
