@@ -4,10 +4,10 @@ Gerada por `scripts/sync.py`. Revise antes de aprovar o PR.
 
 ## oh-my-claudecode
 
-Upstream: `https://github.com/Yeachan-Heo/oh-my-claudecode.git` @ `b8fe8682ae5b`  
+Upstream: `https://github.com/Yeachan-Heo/oh-my-claudecode.git` @ `a1ae209c2868`  
 Skills: 12 · Agentes: 19
 
-Versão: `2026.1130.0`
+Versão: `2026.1215.0`
 
 **Padrões de risco:** nenhum
 
@@ -26,10 +26,10 @@ Versão: `2026.1009.0`
 
 ## vercel
 
-Upstream: `https://github.com/vercel-labs/agent-skills.git` @ `5a37a6329fba`  
+Upstream: `https://github.com/vercel-labs/agent-skills.git` @ `18e8440f8e9e`  
 Skills: 9 · Agentes: 0
 
-Versão: `2026.1130.0`
+Versão: `2026.1215.0`
 
 **Padrões de risco:** 
 - ⚠️ `spawn de processo` em `skills/vercel-optimize/lib/sanitizers/undeclared-dep.mjs:10`
