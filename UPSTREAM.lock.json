@@ -2,8 +2,8 @@
   "oh-my-claudecode": {
     "upstream": "https://github.com/Yeachan-Heo/oh-my-claudecode.git",
     "ref": null,
-    "commit": "a1ae209c28689111e35f71886a04f4ebf61d3188",
-    "version": "2026.1215.0",
+    "commit": "6c8b573ac5ce7a338b16363cd9d90245138b3f27",
+    "version": "2026.1221.0",
     "skills": [
       "verify",
       "research",
