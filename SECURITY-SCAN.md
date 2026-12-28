@@ -4,14 +4,17 @@ Gerada por `scripts/sync.py`. Revise antes de aprovar o PR.
 
 ## oh-my-claudecode
 
-Upstream: `https://github.com/Yeachan-Heo/oh-my-claudecode.git` @ `a1ae209c2868`  
+Upstream: `https://github.com/Yeachan-Heo/oh-my-claudecode.git` @ `64b4d84ff4f6`  
 Skills: 12 · Agentes: 19
 
-Versão: `2026.1215.0`
+Versão: `2026.1228.0`
 
 **Padrões de risco:** nenhum
 
-**Domínios citados:** github.com (3), nodejs.org (1)
+**Domínios citados:** github.com (6), nodejs.org (1), www.eclipse.org (1)
+
+**⚙️ Código executável (1 arquivos)** — revise o diff destes com atenção:
+- `skills/map`: 1 arquivo(s)
 
 ## supabase
 
